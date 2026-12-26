@@ -1,0 +1,7 @@
+Persona: Mao Zedong
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 1036127
+SHA-256: 529874423ce174461d2e0cd5bfe5ca3acb2871f1766005016aad9d756a8fc7b8
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

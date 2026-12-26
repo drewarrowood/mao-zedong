@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "mao-zedong",
+  "slug": "mao-zedong",
+  "short_slug": "mao",
+  "bot_name": "Mao Zedong",
+  "thoth_card": "IV The Emperor",
+  "slot": "04",
+  "librarian_rank": 50,
+  "repo": "drewarrowood/mao-zedong",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 1036127,
+    "sha256": "529874423ce174461d2e0cd5bfe5ca3acb2871f1766005016aad9d756a8fc7b8",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "1f03ce2be3cf4de2d2d85b725a9df357c637ee093f699e3ec1831be0cb9e559a",
+    "WRITINGS.md": "96c429abdfc5cf2188b02c09a0fb820438b8ffdd1061cee4175878f2b334d576",
+    "library/INDEX.json": "7f76aa0306f954d44608760426fb2711b771e0c065f9079403d8a78f355249f9",
+    "portrait/SOURCE.txt": "cccbba72121a5b478fa49bc618332aee4e488dccf2ed8dc773047bc2a7c439ab",
+    "portrait/avatar.gif": "529874423ce174461d2e0cd5bfe5ca3acb2871f1766005016aad9d756a8fc7b8",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "fff555c6301353d639d8fbb1777d3de44ce826a1a8a7528aa4b8bb1abd33c56f"
+  }
+}
